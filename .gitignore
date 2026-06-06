@@ -8,10 +8,15 @@ pnpm-debug.log*
 lerna-debug.log*
 
 node_modules
+build
 dist
 dist-ssr
 *.local
 .env
+screenshots
+tools
+take_screenshots*.js
+*.tex
 
 # Editor directories and files
 .vscode/*
